@@ -1,0 +1,41 @@
+/* UI v6: clean app look - Hind Siliguri, green + mint palette, flat white surfaces */
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang] body {--ink:#1c1f23;--mu2:#6b7280;--gr:#1f6b43;--gr2:#14532d;--mint:#e6f2ea;--ln:#e6e9ec;--pu:#a3a8fa;font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif!important;color:var(--ink)}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang] body :is(button,input,select,textarea,h1,h2,h3,p,span,label,a,small,b){font-family:inherit}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body {background:#f5f8f6!important;background-attachment:scroll!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body h1{font-size:1.5rem;font-weight:700;color:var(--ink);letter-spacing:0}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body h2,html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body h3{font-weight:700;color:var(--ink)}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body :is(.card,.px-card){background:#fff!important;border:1px solid var(--ln)!important;border-radius:20px!important;box-shadow:0 1px 2px rgba(16,24,40,.04)!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .mu{color:var(--mu2)!important}
+/* buttons */
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body button.p,html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body a.btn.p,html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .btn.p{background:var(--gr)!important;color:#fff!important;border:0!important;border-radius:16px!important;font-weight:700;padding:.8rem 1.2rem;box-shadow:0 4px 0 var(--gr2)!important;text-shadow:none!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body button.p:active,html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .btn.p:active{transform:translateY(2px);box-shadow:0 2px 0 var(--gr2)!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body button.back{background:#fff!important;color:var(--gr)!important;border:1px solid var(--ln)!important;border-radius:14px!important;font-weight:600}
+/* subject hero: soft, short */
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .sh{border-radius:22px!important;box-shadow:none!important;padding:1rem 1.1rem!important}
+/* topic / chapter list = checklist rows */
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .csg{display:flex!important;flex-direction:column;gap:.55rem!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .cs{all:unset;box-sizing:border-box;display:flex!important;align-items:center;gap:.8rem;width:100%;background:#fff!important;border:1px solid var(--ln)!important;border-radius:16px!important;padding:.85rem 1rem!important;color:var(--ink)!important;box-shadow:none!important;cursor:pointer}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .cs::before{content:"";flex:none;width:22px;height:22px;border:2px solid #9aa3ad;border-radius:6px}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .cs:active,html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .cs.on{background:var(--mint)!important;border-color:var(--gr)!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .cs .cs-art{display:none!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .cs *{color:inherit!important;text-shadow:none!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .cs small{color:var(--mu2)!important}
+/* inputs */
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body :is(input[type=number],input[type=text],input[type=date],select){background:#eef0f2!important;border:0!important;border-radius:14px!important;padding:.75rem .9rem!important;font-size:1rem;color:var(--ink)}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body input[type=number]:focus,html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body select:focus{outline:2px solid var(--gr)}
+/* exam / solving screen */
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .mqt{font-size:1.08rem;font-weight:600;line-height:1.6;color:var(--ink);margin:.2rem 0 .9rem}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .mopts{display:flex;flex-direction:column;gap:.6rem}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .mopt{font-size:1.02rem;font-weight:500;color:var(--ink)!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .mopt.ok{background:#dcf3e4!important;border-color:var(--gr)!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .mopt.ok .lt{background:var(--gr)!important;border-color:var(--gr)!important;color:#fff!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .mopt.err{background:#fde4e4!important;border-color:#c0392b!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .mopt.err .lt{background:#c0392b!important;border-color:#c0392b!important;color:#fff!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .fb{border-radius:16px!important;padding:.8rem 1rem!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .dock{background:var(--gr2)!important;border-radius:22px!important;padding:.5rem!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .dock button{background:transparent!important;color:#fff!important;box-shadow:none!important;font-weight:700}
+/* nav */
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body nav.nv a .lb{font-weight:600;font-size:.74rem}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body nav.nv a .sl{display:none}
+/* progress header tint to app purple */
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .pgh{background:var(--pu)}

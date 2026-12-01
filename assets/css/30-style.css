@@ -1,0 +1,14 @@
+
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body .fanim{flex:none;width:96px;height:96px;display:block}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body .fanim svg{width:100%;height:100%;overflow:visible}
+.fanim .r1{transform-origin:60px 60px;animation:fa-spin 9s linear infinite}
+.fanim .r2{transform-origin:60px 60px;animation:fa-spin 14s linear infinite reverse}
+.fanim .od{transform-origin:60px 60px;animation:fa-spin 5s linear infinite}
+.fanim .od2{transform-origin:60px 60px;animation:fa-spin 7s linear infinite reverse}
+.fanim .cr{transform-origin:60px 60px;animation:fa-pulse 2.4s ease-in-out infinite}
+.fanim .tx{animation:fa-blink 2.4s ease-in-out infinite}
+@keyframes fa-spin{to{transform:rotate(360deg)}}
+@keyframes fa-pulse{50%{transform:scale(1.08)}}
+@keyframes fa-blink{50%{opacity:.55}}
+@media(min-width:860px){html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body .fanim{width:110px;height:110px}}
+@media(prefers-reduced-motion:reduce){.fanim *{animation:none!important}}

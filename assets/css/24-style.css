@@ -1,0 +1,33 @@
+
+/* ===== MCQ readability + options + fractions (final layer) ===== */
+html[lang][lang][lang][lang][lang][lang][lang][lang] body .mq:not(.mq-t){background:#fff!important;color:#0b0b0b!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang] body .mq small.mu,html[lang][lang][lang][lang][lang][lang][lang][lang] body .mq .src{color:#475569!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang] body .mq :is(.mqt,.mqt b,.mqt span){color:#0b0b0b!important;font-weight:600!important;text-shadow:none!important;opacity:1!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang] body .mq .mqt{font-size:clamp(1.12rem,4.4vw,1.28rem)!important;line-height:1.75!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang] body .mqt .qpass{display:block;margin:.1rem 0 .8rem;padding:.8rem .95rem;border-radius:12px;background:#f1f5f9;border:1px solid #cbd5e1;border-left:5px solid #4f46e5;color:#000!important;font-weight:500!important;font-size:1.02rem;line-height:1.8}
+html[lang][lang][lang][lang][lang][lang][lang][lang] body .mqt .qpass b{color:#4338ca!important;font-weight:800!important;margin-right:.3em}
+html[lang][lang][lang][lang][lang][lang][lang][lang] body .mqt .qmain{display:block;color:#000!important;font-weight:700!important}
+/* option boxes */
+html[lang][lang][lang][lang][lang][lang][lang][lang] body .mopts{display:grid!important;gap:.7rem!important;margin-top:.4rem}
+html[lang][lang][lang][lang][lang][lang][lang][lang] body .mopt{display:flex!important;align-items:center!important;gap:.9rem!important;min-height:58px;padding:.7rem .95rem!important;background:#fff!important;border:2px solid #d5dbe7!important;border-radius:16px!important;box-shadow:0 2px 0 #e2e8f0!important;color:#0b0b0b!important;text-align:left!important;overflow:visible!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang] body .mopt:not(:disabled):hover{transform:none!important;background:#f8fafc!important;border-color:#6366f1!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang] body .mopt:active{transform:scale(.985)!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang] body .mopt .tx{flex:1!important;min-width:0;color:#0b0b0b!important;font-size:1.08rem!important;font-weight:600!important;line-height:1.55!important;overflow-wrap:anywhere}
+html[lang][lang][lang][lang][lang][lang][lang][lang] body .mopt .lt{flex:none!important;width:40px!important;height:40px!important;display:grid!important;place-items:center;border-radius:12px!important;font-size:1.05rem!important;font-weight:800!important;color:#fff!important;border:0!important;box-shadow:none!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang] body .mopt.sel{background:#eef2ff!important;border-color:#4f46e5!important;box-shadow:0 0 0 3px rgba(79,70,229,.18)!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang] body .mopt.ok{background:#dcfce7!important;border-color:#16a34a!important;box-shadow:0 0 0 3px rgba(22,163,74,.18)!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang] body .mopt.err{background:#fee2e2!important;border-color:#dc2626!important;box-shadow:0 0 0 3px rgba(220,38,38,.15)!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang] body .mopt.ok .lt{background:#16a34a!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang] body .mopt.err .lt{background:#dc2626!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang] body .mopt.dim{opacity:.6!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang] body .mopt .ck{width:24px!important;height:24px!important}
+/* other question surfaces: review lists + home quick box keep readable text */
+html[lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .card>b,html[lang][lang][lang][lang][lang][lang][lang][lang]:not([data-theme=dark]) body .card>p>b{color:#0b0b0b}
+/* fractions */
+.fx{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 .18em;line-height:1.2;text-align:center;font-variant-numeric:lining-nums}
+.fx>.fn{display:block;padding:0 .22em .08em;border-bottom:2px solid currentColor}
+.fx>.fd{display:block;padding:.08em .22em 0}
+.fx .fx>.fn,.fx .fx>.fd{font-size:.9em}
+.fxr{display:inline-block;white-space:nowrap}
+.fxr>.fb{display:inline-block;border-top:1.5px solid currentColor;padding:0 .12em;margin-left:.02em}
+.fxs{font-size:.72em;vertical-align:super;line-height:0}.fxu{font-size:.72em;vertical-align:sub;line-height:0}

@@ -1,0 +1,42 @@
+/* Classic icon set: rounded tiles, soft top-down gradient, white glyphs */
+.sj[data-s="Bangla 1st Paper"],.sh[data-s="Bangla 1st Paper"]{--t1:#ff7a59;--t2:#d9362b}
+.sj[data-s="Bangla 2nd Paper"],.sh[data-s="Bangla 2nd Paper"]{--t1:#d977e8;--t2:#8e2fb0}
+.sj[data-s="General Mathematics"],.sh[data-s="General Mathematics"]{--t1:#8e85f5;--t2:#4b3fc4}
+.sj[data-s="Higher Mathematics"],.sh[data-s="Higher Mathematics"]{--t1:#5b7cf0;--t2:#27379c}
+.sj[data-s="Physics"],.sh[data-s="Physics"]{--t1:#4aa8ff;--t2:#0a62d0}
+.sj[data-s="Chemistry"],.sh[data-s="Chemistry"]{--t1:#37cfc3;--t2:#0a847c}
+.sj[data-s="Biology"],.sh[data-s="Biology"]{--t1:#52d66f;--t2:#17893a}
+.sj[data-s="ICT"],.sh[data-s="ICT"]{--t1:#5a6b84;--t2:#1f2a3d}
+.sj[data-s="Bangladesh & Global Studies"],.sh[data-s="Bangladesh & Global Studies"]{--t1:#e0a56a;--t2:#9a5a2a}
+.sj[data-s="Islam & Moral Education"],.sh[data-s="Islam & Moral Education"]{--t1:#4cb782;--t2:#0f6b46}
+.sj[data-s="Accounting"],.sh[data-s="Accounting"]{--t1:#f2b134;--t2:#b87400}
+.sj[data-s="General Science"],.sh[data-s="General Science"]{--t1:#35c3d6;--t2:#0b6f8f}
+.sj[data-s="Civics & Citizenship"],.sh[data-s="Civics & Citizenship"]{--t1:#e8708a;--t2:#a32648}
+.sj[data-s="Geography & Environment"],.sh[data-s="Geography & Environment"]{--t1:#4fd0a0;--t2:#0f7f74}
+.sj[data-s="Economics"],.sh[data-s="Economics"]{--t1:#ffa63d;--t2:#d9660a}
+.sj[data-s="Finance & Banking"],.sh[data-s="Finance & Banking"]{--t1:#4f9a8f;--t2:#12534f}
+.sj[data-s="Business Entrepreneurship"],.sh[data-s="Business Entrepreneurship"]{--t1:#a472f2;--t2:#5b21b6}
+html:not(#_):not(#__) body .sj .sj-ic{flex:none!important;width:42px!important;height:42px!important;padding:0!important;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;opacity:1!important;backdrop-filter:none!important;transform:none!important}
+html:not(#_):not(#__) body .sh .sh-ic{width:56px!important;height:56px!important;padding:0!important;background:none!important;border:0!important;box-shadow:none!important;animation:none!important}
+html:not(#_):not(#__) body :is(.sj-ic,.sh-ic) svg{display:block;width:42px!important;height:42px!important;background:linear-gradient(180deg,var(--t1,var(--g2)),var(--t2,var(--g1)))!important;border-radius:23%!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.32),0 0 0 .5px rgba(0,0,0,.14),0 2px 5px rgba(15,23,42,.18)!important;fill-opacity:1!important;filter:none!important;animation:none!important}
+html:not(#_):not(#__) body .sh .sh-ic svg{width:56px!important;height:56px!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.32),0 0 0 1.5px rgba(255,255,255,.55),0 4px 10px rgba(0,0,0,.25)!important}
+html:not(#_):not(#__) body :is(.pw-ic,.fm-hs>.ic,.fm-hs>span:first-child){background:linear-gradient(180deg,var(--a1,#4aa8ff),var(--a2,#0a62d0))!important;color:#fff!important;border:0!important;border-radius:23%!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.32),0 2px 5px rgba(15,23,42,.2)!important;animation:none!important}
+html:not(#_):not(#__) body li:nth-child(2) .pw-ic{--a1:#52d66f;--a2:#17893a}
+html:not(#_):not(#__) body li:nth-child(3) .pw-ic{--a1:#ffb340;--a2:#e07400}
+html:not(#_):not(#__) body li:nth-child(4) .pw-ic{--a1:#ff6f61;--a2:#d12f2f}
+html:not(#_):not(#__) body li:nth-child(5) .pw-ic{--a1:#a98bfa;--a2:#6236c9}
+html:not(#_):not(#__) body #hmd .hm-p .ic{box-sizing:border-box;width:30px!important;height:30px!important;padding:5px;border-radius:7px;color:#fff!important;stroke:#fff!important;background:linear-gradient(180deg,var(--a1,#9aa1ac),var(--a2,#636a75));box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 1px 2px rgba(0,0,0,.2)}
+html:not(#_):not(#__) body #hmd a[href="#/home"]{--a1:#4aa8ff;--a2:#0a62d0}
+html:not(#_):not(#__) body #hmd a[href="#/learn"]{--a1:#a98bfa;--a2:#6236c9}
+html:not(#_):not(#__) body #hmd a[href="#/qbank"]{--a1:#ffb340;--a2:#e07400}
+html:not(#_):not(#__) body #hmd a[href="#/formula"]{--a1:#37cfc3;--a2:#0a847c}
+html:not(#_):not(#__) body #hmd a[href="#/report"]{--a1:#ff6f91;--a2:#cf2a5c}
+html:not(#_):not(#__) body #hmd small~a{--a1:#52d66f;--a2:#17893a}
+html:not(#_):not(#__) body #hmd small~a~a{--a1:#ff6f61;--a2:#d12f2f}
+html:not(#_):not(#__) body #hmd #hmi{--a1:#6b7fd7;--a2:#2c3e94}
+html:not(#_):not(#__) body nav.nv a .ic{width:25px!important;height:25px!important}
+.et{display:inline-grid!important;place-items:center;flex:none;width:26px;height:26px;border-radius:7px;font-style:normal;color:#fff!important;background:linear-gradient(180deg,var(--a1),var(--a2));box-shadow:inset 0 1px 0 rgba(255,255,255,.32),0 1px 2px rgba(0,0,0,.2)}
+html:not(#_):not(#__) body .et .ic{width:17px!important;height:17px!important;color:#fff!important;stroke:#fff!important}
+.et-star{--a1:#ffd04a;--a2:#e09a00}.et-pencil{--a1:#4aa8ff;--a2:#0a62d0}.et-target{--a1:#52d66f;--a2:#17893a}.et-flame{--a1:#ff8a4c;--a2:#dc3a1e}
+html:not(#_):not(#__) body :is(.ic,.sj-ic,.sh-ic) [stroke="none"]{stroke:none!important}html:not(#_):not(#__) body :is(.ic,.sj-ic,.sh-ic) [fill="none"]{fill:none!important}
+html:not(#_):not(#__) body #hmd small~a[href]{--a1:#52d66f;--a2:#17893a}html:not(#_):not(#__) body #hmd small~a~a[href]{--a1:#ff6f61;--a2:#d12f2f}

@@ -1,0 +1,17 @@
+
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #qb{max-width:560px}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #qb .qb-s{height:40px;padding:0 .5rem 0 .9rem;margin-bottom:.6rem;background:#e6e6e6;font-size:.95rem}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #qb .qb-s input{font-size:.95rem}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #qb .qb-x{width:26px;height:26px;font-size:.75rem}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #qb .qb-g{grid-template-columns:1fr 1fr;gap:.85rem;padding:.9rem;border-radius:22px;background:#d6e4ea;margin-top:0}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #qb .qb-c{aspect-ratio:1/1;min-height:0;padding:.7rem;border-radius:18px}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #qb .qb-c b{font-size:1.08rem;line-height:1.2;font-weight:800}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #qb .qb-gl{font-size:3.4rem;right:.5rem;bottom:.6rem}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #qb .qb-n{position:absolute;left:.5rem;bottom:.5rem;padding:.2rem .55rem;border-radius:10px;font-size:.9rem;gap:.3rem}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #qb .qb-n svg{width:14px;height:14px}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #qb .qb-t{padding:.5rem .9rem;gap:.55rem;background:#fafafa}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #qb .qb-t a,html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #qb .qb-t span{padding:.4rem 1rem;font-size:.9rem;border-width:1.2px}
+@media(max-width:859px){
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body nav.nv a.on{background:#dcebe4!important;color:#1d5c3a!important;border-radius:14px!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body nav.nv a{color:#6b6b6b!important}
+}

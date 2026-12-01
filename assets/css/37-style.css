@@ -1,0 +1,18 @@
+
+html:not(#_):not(#__) body .eni{display:block;fill:currentColor!important;stroke:none!important}
+html:not(#_):not(#__) body .eni *{fill:inherit!important;stroke:inherit!important}
+html:not(#_):not(#__) body .eni .s{fill:none!important;stroke:currentColor!important;stroke-width:2.3px!important;stroke-linecap:round!important;stroke-linejoin:round!important}
+html:not(#_):not(#__) body .eni .cut{fill:none!important;stroke:#fff!important;stroke-width:2.2px!important;stroke-linecap:round!important;stroke-linejoin:round!important}
+html:not(#_):not(#__) body .eni .dot{fill:#fff!important}
+html:not(#_):not(#__) body :is(.en2,.en2x) :is(.en2-ui,.en2-hero i,.en2-mc i){display:grid!important;place-items:center;flex:none;width:3.25rem!important;height:3.25rem!important;border-radius:29%!important;background:linear-gradient(180deg,#fff 0%,#eef2f7 100%)!important;color:var(--a)!important;box-shadow:0 8px 16px -8px rgba(0,0,0,.45),inset 0 1px 0 #fff,inset 0 -1px 0 rgba(0,0,0,.06)!important}
+html:not(#_):not(#__) body :is(.en2,.en2x) .en2-hero i{width:3.7rem!important;height:3.7rem!important}
+html:not(#_):not(#__) body :is(.en2,.en2x) :is(.en2-ui,.en2-hero i,.en2-mc i) .eni{width:62%!important;height:62%!important;color:var(--a)!important}
+html:not(#_):not(#__) body :is(.en2,.en2x) :is(.en2-sec,.en2-rh){display:flex;align-items:center;gap:.5rem}
+html:not(#_):not(#__) body :is(.en2,.en2x) .en2-si{display:grid;place-items:center;flex:none;width:1.75rem;height:1.75rem;border-radius:30%;background:currentColor;box-shadow:0 5px 10px -6px rgba(0,0,0,.5)}
+html:not(#_):not(#__) body :is(.en2,.en2x) .en2-si .eni{width:66%;height:66%;color:#fff!important}
+html:not(#_):not(#__) body :is(.en2,.en2x) .en2-rh .en2-si{background:rgba(255,255,255,.26)}
+html:not(#_):not(#__) body :is(.en2,.en2x) .en2-rh{justify-content:center}
+html:not(#_):not(#__) body :is(.en2,.en2x) .en2-mk{display:inline-block;vertical-align:middle}
+html:not(#_):not(#__) body :is(.en2,.en2x) .en2-mk .eni{width:1.25rem;height:1.25rem}
+html:not(#_):not(#__) body :is(.en2,.en2x) .en2-mk.y{color:#16a34a}html:not(#_):not(#__) body :is(.en2,.en2x) .en2-mk.n{color:#dc2626}
+html:not(#_):not(#__) body .sj[data-en2] .sj-ic .eni{color:#fff!important}
