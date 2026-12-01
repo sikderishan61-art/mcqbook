@@ -1,0 +1,30 @@
+
+/* top quick bar (board qs / model test / ...) removed: everything lives in the 3-line menu */
+#topline{display:none!important}
+#hmb,#hmd{display:none}
+@media(max-width:859px){
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #hmb{display:grid;place-items:center;position:fixed;z-index:100001;top:calc(env(safe-area-inset-top,0px) + 6px);left:8px;width:40px;height:40px;padding:0;border:1.5px solid #14213d;border-radius:6px;background:#fff;color:#14213d;cursor:pointer}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #hmb svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round}
+/* header + bottom bar are fixed: they never move while scrolling */
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body aside#side a.brand{position:fixed!important;top:0;left:0;right:0;z-index:100000;margin:0!important;height:calc(52px + env(safe-area-inset-top,0px));padding:env(safe-area-inset-top,0px) 56px 0!important;display:flex!important;align-items:center;justify-content:center;border-radius:0!important;background:#fff!important;border:0!important;border-bottom:2px solid #14213d!important;box-shadow:none!important;transform:none!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body main#app{padding-top:calc(64px + env(safe-area-inset-top,0px))!important;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body nav.nv{position:fixed!important;left:0;right:0;bottom:0;top:auto!important;transform:none!important;z-index:100000;display:flex!important;gap:0;padding:.25rem .2rem calc(.25rem + env(safe-area-inset-bottom,0px))!important;background:#fff!important;border:0!important;border-top:2px solid #14213d!important;border-radius:0!important;box-shadow:none!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body nav.nv a{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:.3rem .1rem!important;border-radius:4px!important;background:transparent!important;color:#444!important;font-family:"Hind Siliguri","Noto Serif Bengali",serif;font-size:.72rem;font-weight:600}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body nav.nv a .ic{width:22px;height:22px;stroke:currentColor!important;color:inherit!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body nav.nv a .lb{display:none}html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body nav.nv a .sl{display:block!important;color:inherit!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body nav.nv a.on{background:#14213d!important;color:#fff!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body nav.nv a[href="#/formula"]{display:none!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #hmd.open{display:block;position:fixed;inset:0;z-index:100002}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #hmd .hm-bg{position:absolute;inset:0;background:rgba(0,0,0,.45)}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #hmd .hm-p{position:absolute;top:0;bottom:0;left:0;width:min(82vw,320px);overflow:auto;background:#fff;color:#14213d;border-right:2px solid #14213d;padding:env(safe-area-inset-top,0px) 0 calc(16px + env(safe-area-inset-bottom,0px));font-family:"Hind Siliguri","Noto Serif Bengali",serif}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #hmd .hm-h{display:flex;align-items:center;justify-content:space-between;padding:.9rem 1rem;border-bottom:2px solid #14213d;font-size:1.2rem}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #hmd .hm-h button{border:1.5px solid #14213d;background:#fff;color:#14213d;border-radius:6px;width:36px;height:36px;font-size:1rem;cursor:pointer}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #hmd .hm-p a,html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #hmd .hm-p .hm-i{display:flex;align-items:center;gap:.8rem;width:100%;padding:.85rem 1rem;border:0;border-bottom:1px solid #d9d9d9;background:#fff;color:#14213d;font:600 1rem "Hind Siliguri","Noto Serif Bengali",serif;text-decoration:none;text-align:left;cursor:pointer}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #hmd .hm-p a.on{background:#14213d;color:#fff}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #hmd .hm-p .ic{width:22px;height:22px;stroke:currentColor;fill:none;flex:none}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body #hmd .hm-p small{display:block;padding:.7rem 1rem .3rem;color:#666;font-size:.78rem;letter-spacing:.04em}
+}
+body.xrun #hmb,body.xrun #hmd{display:none!important}
+.qb-c{max-width:640px;margin:0 auto;padding:1.4rem 1.2rem;border:1.5px solid #14213d;border-radius:6px;background:#fff;color:#14213d;text-align:center}
+.qb-c h1{margin:0 0 .6rem;font-family:"Noto Serif Bengali","Hind Siliguri",serif}
+.qb-c a{display:inline-block;margin-top:.8rem;padding:.6rem 1.2rem;border:1.5px solid #14213d;border-radius:6px;background:#14213d;color:#fff;text-decoration:none;font-weight:700}

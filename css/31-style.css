@@ -1,0 +1,42 @@
+
+/* theme button was hidden behind the phone header (z-index 100000) */
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body .ctl{z-index:100001!important}
+.ctl button.apq-th.pm-locked{position:relative}
+.ctl button.apq-th.pm-locked::after{content:"★";position:absolute;top:1px;right:1px;z-index:2;width:15px;height:15px;border-radius:50%;display:grid;place-items:center;font:800 9px/1 system-ui,sans-serif;background:#ffc800;color:#4a3500;pointer-events:none}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body .ctl button.apq-th .th-t{display:grid!important;place-items:center!important;width:100%!important;height:100%!important;background:transparent!important;box-shadow:none!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang] body .ctl button.apq-th .th-k{position:static!important;display:grid!important;place-items:center!important;margin:0!important;transform:none!important;background:transparent!important;box-shadow:none!important}
+/* ---- dark mode readability (it is a paid feature now) ---- */
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][data-theme=dark] body #app :is(.mqt,.mqt b){color:#f1f3ff!important;-webkit-text-fill-color:#f1f3ff!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][data-theme=dark] body aside#side a.brand{background:#0f1730!important;border-color:#2a3563!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][data-theme=dark] body aside#side a.brand img{filter:brightness(0) invert(1)!important;mix-blend-mode:normal!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][data-theme=dark] body #app .pgst :is(div,span,b){color:#e8ecf8!important;-webkit-text-fill-color:#e8ecf8!important}
+html[lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][lang][data-theme=dark] body #app .pgc svg text:not([fill="#fff"]){fill:#e8ecf8!important}
+html body #app button.ex-lock{display:flex;align-items:center;gap:.7rem;width:100%;margin:.6rem 0 0;padding:.65rem .85rem;text-align:left;border:1.5px dashed #c99a1d!important;border-radius:14px;background:#fff8e1!important;color:#4a3500!important;cursor:pointer;font-family:inherit;box-shadow:none!important}
+html body #app .ex-lock i{font-style:normal;font-size:1.15rem}
+html body #app .ex-lock span{flex:1;min-width:0;display:block;color:#4a3500}
+html body #app .ex-lock b,html body #app .ex-lock small{display:block;color:#4a3500!important;-webkit-text-fill-color:#4a3500}
+html body #app .ex-lock small{font-size:.8rem;opacity:.85}
+html body #app .ex-lock em{flex:none;font-style:normal;font-weight:800;font-size:.82rem;padding:.35rem .8rem;border-radius:99px;background:#ffc800;color:#3d2c00}
+.pw-o{position:fixed;inset:0;z-index:2147482000;display:grid;place-items:center;padding:1rem;background:rgba(7,11,31,.68);overflow:auto}
+.pw-box{position:relative;width:min(390px,100%);max-height:calc(100vh - 2rem);max-height:calc(100dvh - 2rem);overflow:auto;border-radius:22px;background:#fff;color:#1b1b2f;box-shadow:0 30px 70px -20px rgba(0,0,0,.6)}
+.pw-head{padding:1.2rem 1.4rem 1.1rem;text-align:center;background:linear-gradient(135deg,#14213d,#26396b 60%,#7a1f35);color:#fff}
+html body .pw-box .pw-head *{color:#fff!important;-webkit-text-fill-color:#fff;background:none;border:0}
+html body .pw-box .pw-head small{display:block;font-weight:800;letter-spacing:.12em;color:#ffd75e!important;-webkit-text-fill-color:#ffd75e}
+html body .pw-box .pw-head h2{margin:.35rem 0;padding:0;font-size:1.25rem;line-height:1.35}
+html body .pw-box .pw-head h2::before,html body .pw-box .pw-head h2::after{display:none}
+.pw-price{font-size:2.2rem;font-weight:800;line-height:1.1}.pw-price span{font-size:.95rem;font-weight:600}
+.pw-body{padding:1rem 1.4rem 1.1rem}
+.pw-body ul{list-style:none;margin:0 0 1rem;padding:0}
+html body .pw-box li{margin:.3rem 0;padding-left:1.6rem;position:relative;color:#1b1b2f!important;font-weight:600}
+.pw-box li::before{content:"✓";position:absolute;left:0;color:#15803d;font-weight:800}
+html body .pw-box .pw-body button{display:block;width:100%;margin:.5rem 0 0;padding:.7rem 1rem;border-radius:99px;font-family:inherit;font-weight:800;font-size:.95rem;line-height:1.3;cursor:pointer;box-shadow:none}
+html body .pw-box .pw-body button.pw-main{background:#ffc800!important;color:#3d2c00!important;border:0;border-bottom:4px solid #d9a800}
+html body .pw-box .pw-body button.pw-alt{background:#fff!important;color:#1e3a8a!important;border:2px solid #9db0e4}
+html body .pw-box .pw-body button.pw-later{background:none!important;color:#555d6e!important;border:0;font-weight:600}
+.pw-box summary{cursor:pointer;margin-top:.8rem;text-align:center;font-weight:700;color:#1e3a8a}
+.pw-code{display:flex;gap:.4rem;margin-top:.5rem;align-items:center}
+html body .pw-box .pw-code input{flex:1;min-width:0;margin:0;padding:.6rem .7rem;border-radius:12px;border:2px solid #9db0e4;background:#fff;color:#1b1b2f;font-size:16px}
+html body .pw-box .pw-body .pw-code button{width:auto;flex:none;margin:0;background:#1e3a8a!important;color:#fff!important;border:0}
+html body .pw-box .pw-note,html body .pw-box #pw_msg{margin:.5rem 0 0;text-align:center;font-size:.85rem;color:#555d6e!important}
+html body .pw-box #pw_msg{color:#b3261e!important}
+html body .pw-box .pw-x{position:absolute;top:.5rem;right:.6rem;width:34px;height:34px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:1.4rem;line-height:1;cursor:pointer;z-index:1}
