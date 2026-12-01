@@ -71,7 +71,7 @@ function show(force){
   cc.addEventListener('touchstart',function(e){sy=e.touches[0].clientY;dy=0},{passive:true});
   cc.addEventListener('touchmove',function(e){if(cc.scrollTop>0||innerWidth>600)return;dy=e.touches[0].clientY-sy;if(dy>0){cc.style.transition='none';cc.style.transform='translateY('+dy+'px)'}},{passive:true});
   cc.addEventListener('touchend',function(){if(innerWidth>600)return;cc.style.transition='transform .25s ease';if(dy>90)close(true);else cc.style.transform='';dy=0},{passive:true});
-  d.body.appendChild(o);d.documentElement.classList.add('apq-lock');
+  d.body.appendChild(o);if(force)d.documentElement.classList.add('apq-lock');
   try{o.tabIndex=-1;o.focus({preventScroll:true})}catch(e){}
   ev('app_popup_view');
 }
@@ -111,5 +111,5 @@ ready(function(){var q=0;new MutationObserver(function(){if(q)return;q=requestAn
 var last=get();
 if(last==='dl')return;                                      /* already downloaded: don't nag */
 if(last&&Date.now()-Number(last)<REPEAT_DAYS*864e5)return;
-ready(function(){setTimeout(function(){if(!window.__mcqEntry)show()},800)});
+ready(function(){setTimeout(function(){if(!window.__mcqEntry)show()},40000)});
 })();
